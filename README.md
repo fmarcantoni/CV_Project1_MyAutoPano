@@ -1,6 +1,6 @@
 # RBE/CS 549 Computer Vision - Project 1: MyAutoPano
 
-**Author:** Prahladh Raja (pnamboorkrishnam@wpi.edu), Filippo Marcantoni (fmarcantoni@wpi.edu)(Group 10) 
+**Author:** Filippo Marcantoni (fmarcantoni@wpi.edu), Prahladh Raja (pnamboorkrishnam@wpi.edu) (Group 10) 
 **Course:** RBE/CS 549 - Computer Vision (Prof. Nitin Sanket)  
 **Institution:** Worcester Polytechnic Institute  
 
